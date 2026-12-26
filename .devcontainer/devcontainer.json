@@ -1,0 +1,3 @@
+{"name": "Ambiente basico",
+"image": "mcr.microsoft.com/vscode/devcontainers/universal:latest"
+}
