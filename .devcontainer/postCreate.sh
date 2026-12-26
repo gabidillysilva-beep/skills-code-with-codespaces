@@ -1,1 +1,5 @@
-sudo apt-get update && sudo apt-get install -y sl
+#!/bin/bash
+# Instala o programa sl
+sudo apt-get update
+sudo apt-get install -y sl
+echo "export PATH=$PATH:/usr/games" >> ~/.bashrc
